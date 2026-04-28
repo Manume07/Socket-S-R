@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Nuovo profilo",
+    "Projects": [
+      {
+        "Path": "Forza4Server\\Forza4Server.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Forza4Client\\Forza4Client.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

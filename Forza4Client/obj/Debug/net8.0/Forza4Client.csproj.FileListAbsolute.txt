@@ -1,0 +1,14 @@
+C:\Users\manue\source\repos\Forza4\Forza4Client\bin\Debug\net8.0\Forza4Client.exe
+C:\Users\manue\source\repos\Forza4\Forza4Client\bin\Debug\net8.0\Forza4Client.deps.json
+C:\Users\manue\source\repos\Forza4\Forza4Client\bin\Debug\net8.0\Forza4Client.runtimeconfig.json
+C:\Users\manue\source\repos\Forza4\Forza4Client\bin\Debug\net8.0\Forza4Client.dll
+C:\Users\manue\source\repos\Forza4\Forza4Client\bin\Debug\net8.0\Forza4Client.pdb
+C:\Users\manue\source\repos\Forza4\Forza4Client\obj\Debug\net8.0\Forza4Client.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\manue\source\repos\Forza4\Forza4Client\obj\Debug\net8.0\Forza4Client.AssemblyInfoInputs.cache
+C:\Users\manue\source\repos\Forza4\Forza4Client\obj\Debug\net8.0\Forza4Client.AssemblyInfo.cs
+C:\Users\manue\source\repos\Forza4\Forza4Client\obj\Debug\net8.0\Forza4Client.csproj.CoreCompileInputs.cache
+C:\Users\manue\source\repos\Forza4\Forza4Client\obj\Debug\net8.0\Forza4Client.dll
+C:\Users\manue\source\repos\Forza4\Forza4Client\obj\Debug\net8.0\refint\Forza4Client.dll
+C:\Users\manue\source\repos\Forza4\Forza4Client\obj\Debug\net8.0\Forza4Client.pdb
+C:\Users\manue\source\repos\Forza4\Forza4Client\obj\Debug\net8.0\Forza4Client.genruntimeconfig.cache
+C:\Users\manue\source\repos\Forza4\Forza4Client\obj\Debug\net8.0\ref\Forza4Client.dll

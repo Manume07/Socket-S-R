@@ -1,0 +1,14 @@
+C:\Users\manue\source\repos\Forza4\Forza4Server\bin\Debug\net8.0\Forza4Server.exe
+C:\Users\manue\source\repos\Forza4\Forza4Server\bin\Debug\net8.0\Forza4Server.deps.json
+C:\Users\manue\source\repos\Forza4\Forza4Server\bin\Debug\net8.0\Forza4Server.runtimeconfig.json
+C:\Users\manue\source\repos\Forza4\Forza4Server\bin\Debug\net8.0\Forza4Server.dll
+C:\Users\manue\source\repos\Forza4\Forza4Server\bin\Debug\net8.0\Forza4Server.pdb
+C:\Users\manue\source\repos\Forza4\Forza4Server\obj\Debug\net8.0\Forza4Server.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\manue\source\repos\Forza4\Forza4Server\obj\Debug\net8.0\Forza4Server.AssemblyInfoInputs.cache
+C:\Users\manue\source\repos\Forza4\Forza4Server\obj\Debug\net8.0\Forza4Server.AssemblyInfo.cs
+C:\Users\manue\source\repos\Forza4\Forza4Server\obj\Debug\net8.0\Forza4Server.csproj.CoreCompileInputs.cache
+C:\Users\manue\source\repos\Forza4\Forza4Server\obj\Debug\net8.0\Forza4Server.dll
+C:\Users\manue\source\repos\Forza4\Forza4Server\obj\Debug\net8.0\refint\Forza4Server.dll
+C:\Users\manue\source\repos\Forza4\Forza4Server\obj\Debug\net8.0\Forza4Server.pdb
+C:\Users\manue\source\repos\Forza4\Forza4Server\obj\Debug\net8.0\Forza4Server.genruntimeconfig.cache
+C:\Users\manue\source\repos\Forza4\Forza4Server\obj\Debug\net8.0\ref\Forza4Server.dll
