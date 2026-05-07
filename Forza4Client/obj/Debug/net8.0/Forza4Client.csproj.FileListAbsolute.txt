@@ -12,3 +12,4 @@ C:\Users\manue\source\repos\Forza4\Forza4Client\obj\Debug\net8.0\refint\Forza4Cl
 C:\Users\manue\source\repos\Forza4\Forza4Client\obj\Debug\net8.0\Forza4Client.pdb
 C:\Users\manue\source\repos\Forza4\Forza4Client\obj\Debug\net8.0\Forza4Client.genruntimeconfig.cache
 C:\Users\manue\source\repos\Forza4\Forza4Client\obj\Debug\net8.0\ref\Forza4Client.dll
+C:\Users\manue\source\repos\Forza4\Forza4Client\obj\Debug\net8.0\Forza4Client.sourcelink.json

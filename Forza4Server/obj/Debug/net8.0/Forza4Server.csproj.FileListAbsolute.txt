@@ -12,3 +12,4 @@ C:\Users\manue\source\repos\Forza4\Forza4Server\obj\Debug\net8.0\refint\Forza4Se
 C:\Users\manue\source\repos\Forza4\Forza4Server\obj\Debug\net8.0\Forza4Server.pdb
 C:\Users\manue\source\repos\Forza4\Forza4Server\obj\Debug\net8.0\Forza4Server.genruntimeconfig.cache
 C:\Users\manue\source\repos\Forza4\Forza4Server\obj\Debug\net8.0\ref\Forza4Server.dll
+C:\Users\manue\source\repos\Forza4\Forza4Server\obj\Debug\net8.0\Forza4Server.sourcelink.json

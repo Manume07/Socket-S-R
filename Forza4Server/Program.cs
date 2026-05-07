@@ -58,17 +58,19 @@ namespace Forza4Server
             List<char> colonna6 = new List<char>();
             List<char> colonna7 = new List<char>();
 
-
             bool partitaInCorso = true;
             StreamWriter scrittoreAttivo = writeX;
             StreamReader lettoreAttivo = readX;
             StreamWriter scrittoreAttesa = writeO;
             char simboloCorrente = 'X';
+            string messaggioAzione = "Partita iniziata! Nessuna mossa effettuata.";
 
             while (partitaInCorso)
             {
+                Console.Clear();
+
                 //Numeri el tabellone
-                string grigliaTesto = "\n   1   2   3   4   5   6   7\n";
+                string grigliaTesto = "\n>>> " + messaggioAzione + " <<<\n\n   1   2   3   4   5   6   7\n";
 
                 for (int riga = 5; riga >= 0; riga--)
                 {
@@ -177,7 +179,6 @@ namespace Forza4Server
                             mossaValida = true;
                         }
                         break;
-
                     case 3:
                         if (colonna3.Count < 6)
                         {
@@ -192,7 +193,6 @@ namespace Forza4Server
                             mossaValida = true;
                         }
                         break;
-
                     case 5:
                         if (colonna5.Count < 6)
                         {
@@ -200,7 +200,6 @@ namespace Forza4Server
                             mossaValida = true;
                         }
                         break;
-
                     case 6:
                         if (colonna6.Count < 6)
                         {
@@ -208,7 +207,6 @@ namespace Forza4Server
                             mossaValida = true;
                         }
                         break;
-
                     case 7:
                         if (colonna7.Count < 6)
                         {
@@ -288,7 +286,7 @@ namespace Forza4Server
                 }
 
                 //Controllo Diagonale /
-                for (int i = 0; i < 3; i++)
+                for (int i = 0; i < 3; i++) // i<3 perchè il massimo deve essere 4 
                 {
                     if (colonna4.Count > i && colonna3.Count > i + 1 && colonna2.Count > i + 2 && colonna1.Count > i + 3 && colonna4[i] == simboloCorrente && colonna3[i + 1] == simboloCorrente && colonna2[i + 2] == simboloCorrente && colonna1[i + 3] == simboloCorrente)
                     {
@@ -313,7 +311,7 @@ namespace Forza4Server
                 }
 
                 //Controllo Diagonale \
-                for (int i = 0; i < 3; i++)
+                for (int i = 0; i < 3; i++) // i<3 perchè il massimo deve essere 4 
                 {
                     if (colonna1.Count > i && colonna2.Count > i + 1 && colonna3.Count > i + 2 && colonna4.Count > i + 3 && colonna1[i] == simboloCorrente && colonna2[i + 1] == simboloCorrente && colonna3[i + 2] == simboloCorrente && colonna4[i + 3] == simboloCorrente)
                     {
@@ -342,7 +340,7 @@ namespace Forza4Server
                     // Vittoria
                     Console.WriteLine("\nFINE PARTITA! IL GIOCATORE " + simboloCorrente + " HA VINTO!");
 
-                    string grigliaFinale = "\n   1   2   3   4   5   6   7\n";
+                    string grigliaFinale = "\n>>> MOSSA VINCENTE: Il giocatore " + simboloCorrente + " ha scelto la colonna " + colonnaScelta + " <<<\n\n   1   2   3   4   5   6   7\n";
                     for (int riga = 5; riga >= 0; riga--)
                     {
                         grigliaFinale += " |";
@@ -357,11 +355,13 @@ namespace Forza4Server
                     }
                     grigliaFinale += " -----------------------------\n";
 
-                    scrittoreAttivo.WriteLine("INFO \n" + grigliaFinale + "\n🏆 Hai vinto! Congratulazioni!");
-                    scrittoreAttesa.WriteLine("INFO \n" + grigliaFinale + "\n💀 Hai perso! Il giocatore " + simboloCorrente + " ha vinto!");
+                    scrittoreAttivo.WriteLine("INFO \n" + grigliaFinale + "\n Hai vinto! Congratulazioni!");
+                    scrittoreAttesa.WriteLine("INFO \n" + grigliaFinale + "\n Hai perso! Il giocatore " + simboloCorrente + " ha vinto!");
 
                     break;
                 }
+
+                messaggioAzione = "Ultima mossa: Il giocatore " + simboloCorrente + " ha scelto la colonna " + colonnaScelta;
 
                 //Cambio turno ogni volta che finisce una persona di scrivere
                 if (scrittoreAttivo == writeX)
@@ -380,6 +380,7 @@ namespace Forza4Server
                 }
             }
 
+            // righe per evitare che le finestre non si chiudano da sole 
             Console.WriteLine("\nSessione terminata. Premi INVIO per chiudere il server...");
             Console.ReadLine();
         }

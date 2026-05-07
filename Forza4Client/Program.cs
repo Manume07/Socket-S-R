@@ -1,4 +1,6 @@
-﻿using System.Net.Sockets;
+﻿using System;
+using System.IO;
+using System.Net.Sockets;
 
 namespace Forza4Client
 {
@@ -19,7 +21,7 @@ namespace Forza4Client
                     string messaggio = lettore.ReadLine();
                     if (messaggio == null) break;
 
-                    Console.Clear(); 
+                    Console.Clear();
 
                     if (messaggio.StartsWith("TURNO "))
                     {
